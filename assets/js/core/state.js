@@ -1,0 +1,1 @@
+export const state={data:null,selectedCategoryId:null,selectedTopicId:null,selectedNodeId:null,view:"dashboard",collapsedNodes:new Set()};export function setState(patch){Object.assign(state,patch);window.dispatchEvent(new CustomEvent("app:statechange",{detail:patch}));}

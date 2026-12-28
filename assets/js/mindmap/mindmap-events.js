@@ -1,0 +1,1 @@
+export function bindMindmapEvents(host,{onSelect,onToggle}){host.querySelectorAll("[data-node]").forEach(button=>button.addEventListener("click",e=>{e.stopPropagation();const id=button.dataset.node,toggle=button.querySelector(".node-toggle");if(toggle&&toggle.textContent!=="·")onToggle(id);onSelect(id)}))}

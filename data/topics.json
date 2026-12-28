@@ -1,0 +1,2069 @@
+{
+  "meta": {
+    "title": "Technical Knowledge Hub",
+    "source": "content/T_TOPICS.md",
+    "categoryCount": 6,
+    "topicCount": 47,
+    "conceptCount": 410
+  },
+  "categories": [
+    {
+      "id": "JAVA",
+      "name": "Java",
+      "icon": "coffee",
+      "topics": [
+        {
+          "id": "J01",
+          "title": "Java Fundamentals & OOP",
+          "description": "",
+          "source": "T_TOPICS.md",
+          "concepts": [
+            {
+              "id": "J01-C01",
+              "title": "OOP Principles: Encapsulation, Inheritance, Polymorphism and Abstraction"
+            },
+            {
+              "id": "J01-C02",
+              "title": "Method Overloading, Overriding and Runtime Polymorphism"
+            },
+            {
+              "id": "J01-C03",
+              "title": "Interface vs. Abstract Class"
+            },
+            {
+              "id": "J01-C04",
+              "title": "Composition vs. Inheritance"
+            },
+            {
+              "id": "J01-C05",
+              "title": "SOLID Principles and Object-Oriented Design"
+            },
+            {
+              "id": "J01-C06",
+              "title": "Dependency Inversion vs. Dependency Injection"
+            }
+          ]
+        },
+        {
+          "id": "J02",
+          "title": "Object, String & Immutability",
+          "description": "",
+          "source": "T_TOPICS.md",
+          "concepts": [
+            {
+              "id": "J02-C01",
+              "title": "Object Identity vs. Object Equality"
+            },
+            {
+              "id": "J02-C02",
+              "title": "equals() and hashCode() Contracts"
+            },
+            {
+              "id": "J02-C03",
+              "title": "String Immutability and String Pool"
+            },
+            {
+              "id": "J02-C04",
+              "title": "Immutable Object Design"
+            },
+            {
+              "id": "J02-C05",
+              "title": "Shallow Copy, Deep Copy and Defensive Copying"
+            }
+          ]
+        },
+        {
+          "id": "J03",
+          "title": "Collections Framework",
+          "description": "",
+          "source": "T_TOPICS.md",
+          "concepts": [
+            {
+              "id": "J03-C01",
+              "title": "Collection Interfaces: List, Set, Map and Queue"
+            },
+            {
+              "id": "J03-C02",
+              "title": "ArrayList vs. LinkedList"
+            },
+            {
+              "id": "J03-C03",
+              "title": "HashMap Internals: Hashing and Collision Handling"
+            },
+            {
+              "id": "J03-C04",
+              "title": "HashSet, TreeMap and TreeSet"
+            },
+            {
+              "id": "J03-C05",
+              "title": "Comparable vs. Comparator"
+            },
+            {
+              "id": "J03-C06",
+              "title": "Time Complexity and Collection Selection"
+            },
+            {
+              "id": "J03-C07",
+              "title": "Iteration Behavior: Fail-fast vs. Weakly Consistent"
+            }
+          ]
+        },
+        {
+          "id": "J04",
+          "title": "Generics & Type System",
+          "description": "",
+          "source": "T_TOPICS.md",
+          "concepts": [
+            {
+              "id": "J04-C01",
+              "title": "Generic Classes, Methods and Interfaces"
+            },
+            {
+              "id": "J04-C02",
+              "title": "Bounded Type Parameters and Wildcards"
+            },
+            {
+              "id": "J04-C03",
+              "title": "PECS and Generic API Design"
+            },
+            {
+              "id": "J04-C04",
+              "title": "Generic Invariance and Type Relationships"
+            },
+            {
+              "id": "J04-C05",
+              "title": "Type Erasure and Its Limitations"
+            },
+            {
+              "id": "J04-C06",
+              "title": "Raw Types and Unchecked Operations"
+            }
+          ]
+        },
+        {
+          "id": "J05",
+          "title": "Exception Handling",
+          "description": "",
+          "source": "T_TOPICS.md",
+          "concepts": [
+            {
+              "id": "J05-C01",
+              "title": "Throwable Hierarchy: Error and Exception"
+            },
+            {
+              "id": "J05-C02",
+              "title": "Checked vs. Unchecked Exceptions"
+            },
+            {
+              "id": "J05-C03",
+              "title": "Exception Propagation, Rethrowing and Wrapping"
+            },
+            {
+              "id": "J05-C04",
+              "title": "Custom Exception Design"
+            },
+            {
+              "id": "J05-C05",
+              "title": "try-with-resources and Suppressed Exceptions"
+            },
+            {
+              "id": "J05-C06",
+              "title": "Exception Handling and Logging Best Practices"
+            }
+          ]
+        },
+        {
+          "id": "J06",
+          "title": "Functional Programming & Stream API",
+          "description": "",
+          "source": "T_TOPICS.md",
+          "concepts": [
+            {
+              "id": "J06-C01",
+              "title": "Lambda Expressions and Functional Interfaces"
+            },
+            {
+              "id": "J06-C02",
+              "title": "Method References"
+            },
+            {
+              "id": "J06-C03",
+              "title": "Functional Programming: Immutability and Side Effects"
+            },
+            {
+              "id": "J06-C04",
+              "title": "Stream API: Pipeline and Lazy Evaluation"
+            },
+            {
+              "id": "J06-C05",
+              "title": "Stream Transformations: map(), flatMap() and reduce()"
+            },
+            {
+              "id": "J06-C06",
+              "title": "Collectors and Data Aggregation"
+            },
+            {
+              "id": "J06-C07",
+              "title": "Optional and Null Handling"
+            },
+            {
+              "id": "J06-C08",
+              "title": "Sequential vs. Parallel Streams"
+            }
+          ]
+        },
+        {
+          "id": "J07",
+          "title": "JVM Architecture, Runtime Memory & Garbage Collection",
+          "description": "",
+          "source": "T_TOPICS.md",
+          "concepts": [
+            {
+              "id": "J07-C01",
+              "title": "JVM Architecture and Runtime Data Areas"
+            },
+            {
+              "id": "J07-C02",
+              "title": "Heap, Stack, Metaspace and Native Memory"
+            },
+            {
+              "id": "J07-C03",
+              "title": "Class Loading and Class Loaders"
+            },
+            {
+              "id": "J07-C04",
+              "title": "Bytecode Execution and JIT Compilation"
+            },
+            {
+              "id": "J07-C05",
+              "title": "Object Allocation and Garbage Collection"
+            },
+            {
+              "id": "J07-C06",
+              "title": "Object Reachability, Memory Leaks and Object Retention"
+            },
+            {
+              "id": "J07-C07",
+              "title": "GC Performance and Stop-the-World Pauses"
+            },
+            {
+              "id": "J07-C08",
+              "title": "JVM Diagnostics: GC Logs, Heap Dumps and JFR"
+            }
+          ]
+        },
+        {
+          "id": "J08",
+          "title": "Multithreading, Concurrency & Java Memory Model",
+          "description": "",
+          "source": "T_TOPICS.md",
+          "concepts": [
+            {
+              "id": "J08-C01",
+              "title": "Thread Lifecycle and Thread Safety"
+            },
+            {
+              "id": "J08-C02",
+              "title": "Java Memory Model: Visibility, Atomicity and Ordering"
+            },
+            {
+              "id": "J08-C03",
+              "title": "Happens-Before Relationship and Safe Publication"
+            },
+            {
+              "id": "J08-C04",
+              "title": "synchronized, volatile and Lock"
+            },
+            {
+              "id": "J08-C05",
+              "title": "Atomic Classes, CAS and Concurrent Collections"
+            },
+            {
+              "id": "J08-C06",
+              "title": "ExecutorService and Thread Pool Management"
+            },
+            {
+              "id": "J08-C07",
+              "title": "Future and CompletableFuture"
+            },
+            {
+              "id": "J08-C08",
+              "title": "Interruption, Cancellation and Asynchronous Workflows"
+            },
+            {
+              "id": "J08-C09",
+              "title": "Race Conditions, Deadlocks and Starvation"
+            },
+            {
+              "id": "J08-C10",
+              "title": "Virtual Threads and Their Use Cases"
+            },
+            {
+              "id": "J08-C11",
+              "title": "Concurrency Diagnostics and Performance"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ORACLE",
+      "name": "Oracle Database",
+      "icon": "database",
+      "topics": [
+        {
+          "id": "O01",
+          "title": "SQL Fundamentals",
+          "description": "",
+          "source": "T_TOPICS.md",
+          "concepts": [
+            {
+              "id": "O01-C01",
+              "title": "SELECT, DISTINCT and ORDER BY"
+            },
+            {
+              "id": "O01-C02",
+              "title": "WHERE, GROUP BY and HAVING"
+            },
+            {
+              "id": "O01-C03",
+              "title": "Aggregate Functions and NULL Handling"
+            },
+            {
+              "id": "O01-C04",
+              "title": "SQL Three-Valued Logic and Operator Precedence"
+            },
+            {
+              "id": "O01-C05",
+              "title": "INSERT, UPDATE and DELETE"
+            },
+            {
+              "id": "O01-C06",
+              "title": "Set Operators"
+            },
+            {
+              "id": "O01-C07",
+              "title": "SQL Execution Order"
+            },
+            {
+              "id": "O01-C08",
+              "title": "SQL Injection Prevention"
+            }
+          ]
+        },
+        {
+          "id": "O02",
+          "title": "Joins, Subqueries & Analytic Functions",
+          "description": "",
+          "source": "T_TOPICS.md",
+          "concepts": [
+            {
+              "id": "O02-C01",
+              "title": "INNER, LEFT, RIGHT and FULL OUTER JOIN"
+            },
+            {
+              "id": "O02-C02",
+              "title": "Join Cardinality and Result Set Duplication"
+            },
+            {
+              "id": "O02-C03",
+              "title": "JOIN Conditions: ON vs. WHERE"
+            },
+            {
+              "id": "O02-C04",
+              "title": "Scalar, Correlated and Non-correlated Subqueries"
+            },
+            {
+              "id": "O02-C05",
+              "title": "IN, EXISTS, NOT IN and NOT EXISTS"
+            },
+            {
+              "id": "O02-C06",
+              "title": "Window Functions and PARTITION BY"
+            },
+            {
+              "id": "O02-C07",
+              "title": "ROW_NUMBER, RANK and DENSE_RANK"
+            },
+            {
+              "id": "O02-C08",
+              "title": "Window Frames: ROWS vs. RANGE"
+            },
+            {
+              "id": "O02-C09",
+              "title": "Analytic Function Categories and Use Cases"
+            }
+          ]
+        },
+        {
+          "id": "O03",
+          "title": "Data Modeling & Constraints",
+          "description": "",
+          "source": "T_TOPICS.md",
+          "concepts": [
+            {
+              "id": "O03-C01",
+              "title": "Primary Keys, Foreign Keys and Unique Constraints"
+            },
+            {
+              "id": "O03-C02",
+              "title": "NOT NULL and CHECK Constraints"
+            },
+            {
+              "id": "O03-C03",
+              "title": "Natural Keys vs. Surrogate Keys"
+            },
+            {
+              "id": "O03-C04",
+              "title": "Relationship Modeling and Referential Integrity"
+            },
+            {
+              "id": "O03-C05",
+              "title": "Database Normalization and Functional Dependencies"
+            },
+            {
+              "id": "O03-C06",
+              "title": "Denormalization and Data Consistency"
+            },
+            {
+              "id": "O03-C07",
+              "title": "Data Integrity and Schema Design Trade-offs"
+            }
+          ]
+        },
+        {
+          "id": "O04",
+          "title": "Oracle Architecture",
+          "description": "",
+          "source": "T_TOPICS.md",
+          "concepts": [
+            {
+              "id": "O04-C01",
+              "title": "Oracle Database vs. Oracle Instance"
+            },
+            {
+              "id": "O04-C02",
+              "title": "Instance Startup and Database States"
+            },
+            {
+              "id": "O04-C03",
+              "title": "SGA, PGA and Memory Management"
+            },
+            {
+              "id": "O04-C04",
+              "title": "Background Processes and Their Responsibilities"
+            },
+            {
+              "id": "O04-C05",
+              "title": "Redo, Undo and Checkpoint Processing"
+            },
+            {
+              "id": "O04-C06",
+              "title": "Data Files, Control Files and Online Redo Logs"
+            },
+            {
+              "id": "O04-C07",
+              "title": "Instance Recovery and Media Recovery"
+            },
+            {
+              "id": "O04-C08",
+              "title": "Logical and Physical Storage Structures"
+            },
+            {
+              "id": "O04-C09",
+              "title": "Connection, Session and Server Process Architecture"
+            }
+          ]
+        },
+        {
+          "id": "O05",
+          "title": "Indexes & Access Paths",
+          "description": "",
+          "source": "T_TOPICS.md",
+          "concepts": [
+            {
+              "id": "O05-C01",
+              "title": "B-tree Index Structure and Operations"
+            },
+            {
+              "id": "O05-C02",
+              "title": "Unique and Non-unique Indexes"
+            },
+            {
+              "id": "O05-C03",
+              "title": "Composite Indexes and Leading Columns"
+            },
+            {
+              "id": "O05-C04",
+              "title": "Index Selectivity and Clustering Factor"
+            },
+            {
+              "id": "O05-C05",
+              "title": "Index Statistics and Index Access Characteristics"
+            },
+            {
+              "id": "O05-C06",
+              "title": "Index Access Paths and Full Table Scans"
+            },
+            {
+              "id": "O05-C07",
+              "title": "Predicate and Index Usability"
+            },
+            {
+              "id": "O05-C08",
+              "title": "Function-based Indexes"
+            },
+            {
+              "id": "O05-C09",
+              "title": "Index Maintenance and DML Overhead"
+            },
+            {
+              "id": "O05-C10",
+              "title": "Index Selection and Workload Trade-offs"
+            }
+          ]
+        },
+        {
+          "id": "O06",
+          "title": "Execution Plan & Optimizer",
+          "description": "",
+          "source": "T_TOPICS.md",
+          "concepts": [
+            {
+              "id": "O06-C01",
+              "title": "Execution Plan Structure and Interpretation"
+            },
+            {
+              "id": "O06-C02",
+              "title": "EXPLAIN PLAN vs. Actual Cursor Execution Plan"
+            },
+            {
+              "id": "O06-C03",
+              "title": "Cost-Based Optimizer (CBO)"
+            },
+            {
+              "id": "O06-C04",
+              "title": "Table, Column and Index Statistics"
+            },
+            {
+              "id": "O06-C05",
+              "title": "Cardinality and Selectivity Estimation"
+            },
+            {
+              "id": "O06-C06",
+              "title": "Histograms and Data Distribution"
+            },
+            {
+              "id": "O06-C07",
+              "title": "Join Order and Join Methods"
+            },
+            {
+              "id": "O06-C08",
+              "title": "Access Predicates vs. Filter Predicates"
+            },
+            {
+              "id": "O06-C09",
+              "title": "Estimated vs. Actual Execution Statistics"
+            },
+            {
+              "id": "O06-C10",
+              "title": "Bind Variables, Parsing and Cursor Sharing"
+            },
+            {
+              "id": "O06-C11",
+              "title": "Bind Peeking and Adaptive Cursor Sharing"
+            },
+            {
+              "id": "O06-C12",
+              "title": "Execution Plan Stability and SQL Plan Baselines"
+            }
+          ]
+        },
+        {
+          "id": "O07",
+          "title": "SQL Performance Tuning",
+          "description": "",
+          "source": "T_TOPICS.md",
+          "concepts": [
+            {
+              "id": "O07-C01",
+              "title": "SQL Performance Investigation and Bottleneck Identification"
+            },
+            {
+              "id": "O07-C02",
+              "title": "SQL Rewriting and Query Optimization"
+            },
+            {
+              "id": "O07-C03",
+              "title": "Reducing Data Access and Intermediate Result Sets"
+            },
+            {
+              "id": "O07-C04",
+              "title": "Sorting, Grouping and TEMP Space Optimization"
+            },
+            {
+              "id": "O07-C05",
+              "title": "Database Wait Events and Resource Analysis"
+            },
+            {
+              "id": "O07-C06",
+              "title": "SQL Performance Metrics and Benchmarking"
+            },
+            {
+              "id": "O07-C07",
+              "title": "Performance Validation and Regression Analysis"
+            }
+          ]
+        },
+        {
+          "id": "O08",
+          "title": "Transactions, Concurrency & Locking",
+          "description": "",
+          "source": "T_TOPICS.md",
+          "concepts": [
+            {
+              "id": "O08-C01",
+              "title": "ACID Properties and Transaction Management"
+            },
+            {
+              "id": "O08-C02",
+              "title": "COMMIT, ROLLBACK and SAVEPOINT"
+            },
+            {
+              "id": "O08-C03",
+              "title": "Oracle Read Consistency and MVCC"
+            },
+            {
+              "id": "O08-C04",
+              "title": "READ COMMITTED and SERIALIZABLE Isolation"
+            },
+            {
+              "id": "O08-C05",
+              "title": "Undo and Redo in Transaction Processing"
+            },
+            {
+              "id": "O08-C06",
+              "title": "Row-level Locks and Locking Mechanisms"
+            },
+            {
+              "id": "O08-C07",
+              "title": "SELECT FOR UPDATE and Lock Acquisition"
+            },
+            {
+              "id": "O08-C08",
+              "title": "Lock Contention and Blocking Sessions"
+            },
+            {
+              "id": "O08-C09",
+              "title": "Deadlocks and Deadlock Detection"
+            },
+            {
+              "id": "O08-C10",
+              "title": "Transaction Boundaries and Concurrent Updates"
+            },
+            {
+              "id": "O08-C11",
+              "title": "Deadlock Handling, Retry and Idempotency"
+            }
+          ]
+        },
+        {
+          "id": "O09",
+          "title": "PL/SQL & Database Programming",
+          "description": "",
+          "source": "T_TOPICS.md",
+          "concepts": [
+            {
+              "id": "O09-C01",
+              "title": "Procedures, Functions and Packages"
+            },
+            {
+              "id": "O09-C02",
+              "title": "Variables, Parameters and Data Types"
+            },
+            {
+              "id": "O09-C03",
+              "title": "%TYPE and %ROWTYPE"
+            },
+            {
+              "id": "O09-C04",
+              "title": "Implicit and Explicit Cursors"
+            },
+            {
+              "id": "O09-C05",
+              "title": "Exception Handling and Transaction Behavior"
+            },
+            {
+              "id": "O09-C06",
+              "title": "Triggers and Stored Program Units"
+            },
+            {
+              "id": "O09-C07",
+              "title": "Dynamic SQL Safety and SQL Injection Prevention"
+            },
+            {
+              "id": "O09-C08",
+              "title": "Bulk Processing: BULK COLLECT and FORALL"
+            },
+            {
+              "id": "O09-C09",
+              "title": "PL/SQL Performance and Context Switching"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "SPRING",
+      "name": "Spring Framework",
+      "icon": "layers",
+      "topics": [
+        {
+          "id": "S01",
+          "title": "IoC, Dependency Injection & Bean Lifecycle",
+          "description": "",
+          "source": "T_TOPICS.md",
+          "concepts": [
+            {
+              "id": "S01-C01",
+              "title": "IoC Container and Dependency Injection"
+            },
+            {
+              "id": "S01-C02",
+              "title": "Bean Creation and Lifecycle"
+            },
+            {
+              "id": "S01-C03",
+              "title": "Bean Scopes"
+            },
+            {
+              "id": "S01-C04",
+              "title": "@Component, @Service, @Repository and @Bean"
+            },
+            {
+              "id": "S01-C05",
+              "title": "Constructor vs. Field Injection"
+            },
+            {
+              "id": "S01-C06",
+              "title": "Circular Dependencies"
+            }
+          ]
+        },
+        {
+          "id": "S02",
+          "title": "Spring Boot & Configuration",
+          "description": "",
+          "source": "T_TOPICS.md",
+          "concepts": [
+            {
+              "id": "S02-C01",
+              "title": "Auto-configuration"
+            },
+            {
+              "id": "S02-C02",
+              "title": "Starter Dependencies"
+            },
+            {
+              "id": "S02-C03",
+              "title": "Application Properties and YAML"
+            },
+            {
+              "id": "S02-C04",
+              "title": "Profiles and Externalized Configuration"
+            },
+            {
+              "id": "S02-C05",
+              "title": "Conditional Configuration"
+            },
+            {
+              "id": "S02-C06",
+              "title": "Application Startup and Configuration Troubleshooting"
+            }
+          ]
+        },
+        {
+          "id": "S03",
+          "title": "AOP & Proxy Mechanism",
+          "description": "",
+          "source": "T_TOPICS.md",
+          "concepts": [
+            {
+              "id": "S03-C01",
+              "title": "Aspect-Oriented Programming"
+            },
+            {
+              "id": "S03-C02",
+              "title": "JDK Dynamic Proxies vs. CGLIB"
+            },
+            {
+              "id": "S03-C03",
+              "title": "Advice, Pointcuts and Aspects"
+            },
+            {
+              "id": "S03-C04",
+              "title": "Proxy-based Method Interception"
+            },
+            {
+              "id": "S03-C05",
+              "title": "Self-invocation Limitations"
+            },
+            {
+              "id": "S03-C06",
+              "title": "Relationship between AOP and Transactions"
+            }
+          ]
+        },
+        {
+          "id": "S04",
+          "title": "Transaction Management",
+          "description": "",
+          "source": "T_TOPICS.md",
+          "concepts": [
+            {
+              "id": "S04-C01",
+              "title": "@Transactional"
+            },
+            {
+              "id": "S04-C02",
+              "title": "Transaction Propagation"
+            },
+            {
+              "id": "S04-C03",
+              "title": "Isolation Levels"
+            },
+            {
+              "id": "S04-C04",
+              "title": "Rollback Rules"
+            },
+            {
+              "id": "S04-C05",
+              "title": "Transaction Boundaries"
+            },
+            {
+              "id": "S04-C06",
+              "title": "Proxy-related Pitfalls"
+            },
+            {
+              "id": "S04-C07",
+              "title": "Transactions across Multiple Resources"
+            }
+          ]
+        },
+        {
+          "id": "S05",
+          "title": "Spring MVC & REST API",
+          "description": "",
+          "source": "T_TOPICS.md",
+          "concepts": [
+            {
+              "id": "S05-C01",
+              "title": "Request Lifecycle and DispatcherServlet"
+            },
+            {
+              "id": "S05-C02",
+              "title": "Controllers and Request Mapping"
+            },
+            {
+              "id": "S05-C03",
+              "title": "DTOs, Validation and Serialization"
+            },
+            {
+              "id": "S05-C04",
+              "title": "Exception Handling"
+            },
+            {
+              "id": "S05-C05",
+              "title": "REST Principles and HTTP Semantics"
+            },
+            {
+              "id": "S05-C06",
+              "title": "Pagination, Filtering and API Versioning"
+            },
+            {
+              "id": "S05-C07",
+              "title": "API Security and Error Responses"
+            }
+          ]
+        },
+        {
+          "id": "S06",
+          "title": "Spring Security & Authentication",
+          "description": "",
+          "source": "T_TOPICS.md",
+          "concepts": [
+            {
+              "id": "S06-C01",
+              "title": "Authentication vs. Authorization"
+            },
+            {
+              "id": "S06-C02",
+              "title": "Security Filter Chain"
+            },
+            {
+              "id": "S06-C03",
+              "title": "JWT and Session-based Authentication"
+            },
+            {
+              "id": "S06-C04",
+              "title": "Password Hashing"
+            },
+            {
+              "id": "S06-C05",
+              "title": "Role-based Access Control"
+            },
+            {
+              "id": "S06-C06",
+              "title": "CSRF and CORS"
+            },
+            {
+              "id": "S06-C07",
+              "title": "Common API Security Vulnerabilities"
+            }
+          ]
+        },
+        {
+          "id": "S07",
+          "title": "Spring Data JPA & Hibernate",
+          "description": "",
+          "source": "T_TOPICS.md",
+          "concepts": [
+            {
+              "id": "S07-C01",
+              "title": "JPA, Hibernate and Persistence Context"
+            },
+            {
+              "id": "S07-C02",
+              "title": "Entity Lifecycle and Dirty Checking"
+            },
+            {
+              "id": "S07-C03",
+              "title": "Entity Relationships and Cascading"
+            },
+            {
+              "id": "S07-C04",
+              "title": "Lazy vs. Eager Loading"
+            },
+            {
+              "id": "S07-C05",
+              "title": "N+1 Query Problem and Fetch Strategies"
+            },
+            {
+              "id": "S07-C06",
+              "title": "JPQL, Native SQL and Criteria API"
+            },
+            {
+              "id": "S07-C07",
+              "title": "Spring Data JPA Repository Abstraction"
+            },
+            {
+              "id": "S07-C08",
+              "title": "Optimistic vs. Pessimistic Locking"
+            },
+            {
+              "id": "S07-C09",
+              "title": "JDBC Batching and Bulk Operations"
+            },
+            {
+              "id": "S07-C10",
+              "title": "Pagination and Query Performance"
+            },
+            {
+              "id": "S07-C11",
+              "title": "Persistence Context Overhead"
+            },
+            {
+              "id": "S07-C12",
+              "title": "ORM-generated SQL Analysis"
+            }
+          ]
+        },
+        {
+          "id": "S08",
+          "title": "MyBatis & SQL Mapping",
+          "description": "",
+          "source": "T_TOPICS.md",
+          "concepts": [
+            {
+              "id": "S08-C01",
+              "title": "MyBatis Architecture and Mapper Interfaces"
+            },
+            {
+              "id": "S08-C02",
+              "title": "XML-based vs. Annotation-based SQL Mapping"
+            },
+            {
+              "id": "S08-C03",
+              "title": "Dynamic SQL: if, choose, where, set and foreach"
+            },
+            {
+              "id": "S08-C04",
+              "title": "Result Mapping: resultMap and Nested Mappings"
+            },
+            {
+              "id": "S08-C05",
+              "title": "Parameter Binding and SQL Injection Prevention"
+            },
+            {
+              "id": "S08-C06",
+              "title": "Batch Operations and Transaction Integration"
+            },
+            {
+              "id": "S08-C07",
+              "title": "MyBatis Integration with Spring Boot"
+            }
+          ]
+        },
+        {
+          "id": "S09",
+          "title": "Testing & Spring Boot Troubleshooting",
+          "description": "",
+          "source": "T_TOPICS.md",
+          "concepts": [
+            {
+              "id": "S09-C01",
+              "title": "Unit Testing with JUnit 5 and Mockito"
+            },
+            {
+              "id": "S09-C02",
+              "title": "Mocking, Stubbing & Verification"
+            },
+            {
+              "id": "S09-C03",
+              "title": "Spring Boot Integration Testing"
+            },
+            {
+              "id": "S09-C04",
+              "title": "Spring Boot Test Slices"
+            },
+            {
+              "id": "S09-C05",
+              "title": "Test Configuration, Data Management & Isolation"
+            },
+            {
+              "id": "S09-C06",
+              "title": "Testcontainers & Database Integration Testing"
+            },
+            {
+              "id": "S09-C07",
+              "title": "Testing Transactional Behavior"
+            },
+            {
+              "id": "S09-C08",
+              "title": "Spring Boot Actuator & Health Checks"
+            },
+            {
+              "id": "S09-C09",
+              "title": "Application Logging & Production Diagnostics"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "SYSTEM-DESIGN",
+      "name": "System Design",
+      "icon": "workflow",
+      "topics": [
+        {
+          "id": "D01",
+          "title": "Requirements & API Design",
+          "description": "",
+          "source": "T_TOPICS.md",
+          "concepts": [
+            {
+              "id": "D01-C01",
+              "title": "Business Requirements & Functional Requirements"
+            },
+            {
+              "id": "D01-C02",
+              "title": "Non-functional Requirements (NFRs)"
+            },
+            {
+              "id": "D01-C03",
+              "title": "Actors, Use Cases & System Boundaries"
+            },
+            {
+              "id": "D01-C04",
+              "title": "REST API Design & Resource Modeling"
+            },
+            {
+              "id": "D01-C05",
+              "title": "API Contracts: Request & Response"
+            },
+            {
+              "id": "D01-C06",
+              "title": "HTTP Methods, Status Codes & Idempotency"
+            },
+            {
+              "id": "D01-C07",
+              "title": "Pagination, Filtering & Sorting"
+            },
+            {
+              "id": "D01-C08",
+              "title": "API Versioning & Backward Compatibility"
+            },
+            {
+              "id": "D01-C09",
+              "title": "Authentication & Authorization Fundamentals"
+            },
+            {
+              "id": "D01-C10",
+              "title": "Error Handling & API Contract Consistency"
+            }
+          ]
+        },
+        {
+          "id": "D02",
+          "title": "Capacity Estimation",
+          "description": "",
+          "source": "T_TOPICS.md",
+          "concepts": [
+            {
+              "id": "D02-C01",
+              "title": "DAU, MAU, Concurrent Users & Sessions"
+            },
+            {
+              "id": "D02-C02",
+              "title": "Requests per Second (RPS/QPS)"
+            },
+            {
+              "id": "D02-C03",
+              "title": "Average Traffic vs. Peak Traffic"
+            },
+            {
+              "id": "D02-C04",
+              "title": "Read/Write Workload Estimation"
+            },
+            {
+              "id": "D02-C05",
+              "title": "Storage & Data Growth Estimation"
+            },
+            {
+              "id": "D02-C06",
+              "title": "Network Bandwidth Estimation"
+            },
+            {
+              "id": "D02-C07",
+              "title": "Resource Utilization & Capacity Planning"
+            },
+            {
+              "id": "D02-C08",
+              "title": "Bottleneck & Saturation Point Analysis"
+            },
+            {
+              "id": "D02-C09",
+              "title": "Capacity Headroom & Growth Forecasting"
+            }
+          ]
+        },
+        {
+          "id": "D03",
+          "title": "Data Modeling & Database Design",
+          "description": "",
+          "source": "T_TOPICS.md",
+          "concepts": [
+            {
+              "id": "D03-C01",
+              "title": "Relational Data Modeling"
+            },
+            {
+              "id": "D03-C02",
+              "title": "Entities, Relationships & Constraints"
+            },
+            {
+              "id": "D03-C03",
+              "title": "Primary Keys, Foreign Keys & Unique Constraints"
+            },
+            {
+              "id": "D03-C04",
+              "title": "Normalization vs. Denormalization"
+            },
+            {
+              "id": "D03-C05",
+              "title": "SQL vs. NoSQL Database Selection"
+            },
+            {
+              "id": "D03-C06",
+              "title": "Database Indexing Fundamentals"
+            },
+            {
+              "id": "D03-C07",
+              "title": "Read-heavy vs. Write-heavy Workloads"
+            },
+            {
+              "id": "D03-C08",
+              "title": "Database Partitioning & Sharding"
+            },
+            {
+              "id": "D03-C09",
+              "title": "Database Replication Fundamentals"
+            }
+          ]
+        },
+        {
+          "id": "D04",
+          "title": "Scaling & Load Balancing",
+          "description": "",
+          "source": "T_TOPICS.md",
+          "concepts": [
+            {
+              "id": "D04-C01",
+              "title": "Vertical Scaling vs. Horizontal Scaling"
+            },
+            {
+              "id": "D04-C02",
+              "title": "Stateless Application Design"
+            },
+            {
+              "id": "D04-C03",
+              "title": "Load Balancing Algorithms"
+            },
+            {
+              "id": "D04-C04",
+              "title": "Layer 4 vs. Layer 7 Load Balancing"
+            },
+            {
+              "id": "D04-C05",
+              "title": "Session Management & Sticky Sessions"
+            },
+            {
+              "id": "D04-C06",
+              "title": "Horizontal Scaling & Auto Scaling"
+            },
+            {
+              "id": "D04-C07",
+              "title": "Database Read Replicas"
+            },
+            {
+              "id": "D04-C08",
+              "title": "Database Sharding Strategies"
+            },
+            {
+              "id": "D04-C09",
+              "title": "CDN & Static Content Delivery"
+            },
+            {
+              "id": "D04-C10",
+              "title": "Scaling Trade-offs & Bottleneck Analysis"
+            }
+          ]
+        },
+        {
+          "id": "D05",
+          "title": "Caching",
+          "description": "",
+          "source": "T_TOPICS.md",
+          "concepts": [
+            {
+              "id": "D05-C01",
+              "title": "Caching Fundamentals & Use Cases"
+            },
+            {
+              "id": "D05-C02",
+              "title": "Cache-aside, Read-through & Write-through"
+            },
+            {
+              "id": "D05-C03",
+              "title": "Write-behind Caching"
+            },
+            {
+              "id": "D05-C04",
+              "title": "Local Cache vs. Distributed Cache"
+            },
+            {
+              "id": "D05-C05",
+              "title": "Cache Invalidation & Data Consistency"
+            },
+            {
+              "id": "D05-C06",
+              "title": "TTL & Eviction Policies"
+            },
+            {
+              "id": "D05-C07",
+              "title": "Cache Penetration, Stampede & Avalanche"
+            },
+            {
+              "id": "D05-C08",
+              "title": "Hot Keys & Cache Distribution"
+            },
+            {
+              "id": "D05-C09",
+              "title": "Redis Fundamentals & High Availability"
+            }
+          ]
+        },
+        {
+          "id": "D06",
+          "title": "Messaging & Event-Driven Architecture",
+          "description": "",
+          "source": "T_TOPICS.md",
+          "concepts": [
+            {
+              "id": "D06-C01",
+              "title": "Synchronous vs. Asynchronous Communication"
+            },
+            {
+              "id": "D06-C02",
+              "title": "Message Queues, Pub/Sub & Event Streams"
+            },
+            {
+              "id": "D06-C03",
+              "title": "Message, Command & Event"
+            },
+            {
+              "id": "D06-C04",
+              "title": "Producers, Consumers & Message Brokers"
+            },
+            {
+              "id": "D06-C05",
+              "title": "Delivery Semantics: At-most-once & At-least-once"
+            },
+            {
+              "id": "D06-C06",
+              "title": "Message Ordering & Partitioning"
+            },
+            {
+              "id": "D06-C07",
+              "title": "Retry & Dead-Letter Queues"
+            },
+            {
+              "id": "D06-C08",
+              "title": "Idempotent Consumers & Duplicate Messages"
+            },
+            {
+              "id": "D06-C09",
+              "title": "Event-Driven Architecture Trade-offs"
+            },
+            {
+              "id": "D06-C10",
+              "title": "Queue Backlog & Consumer Scaling"
+            }
+          ]
+        },
+        {
+          "id": "D07",
+          "title": "Distributed Transactions, Consistency & Idempotency",
+          "description": "",
+          "source": "T_TOPICS.md",
+          "concepts": [
+            {
+              "id": "D07-C01",
+              "title": "ACID vs. BASE"
+            },
+            {
+              "id": "D07-C02",
+              "title": "Strong Consistency vs. Eventual Consistency"
+            },
+            {
+              "id": "D07-C03",
+              "title": "Database Replication & Replication Lag"
+            },
+            {
+              "id": "D07-C04",
+              "title": "Read-after-write Consistency"
+            },
+            {
+              "id": "D07-C05",
+              "title": "Distributed Transactions & 2PC Limitations"
+            },
+            {
+              "id": "D07-C06",
+              "title": "Saga Pattern: Choreography vs. Orchestration"
+            },
+            {
+              "id": "D07-C07",
+              "title": "Compensating Transactions"
+            },
+            {
+              "id": "D07-C08",
+              "title": "Transactional Outbox Pattern"
+            },
+            {
+              "id": "D07-C09",
+              "title": "Idempotency Keys & Duplicate Request Handling"
+            },
+            {
+              "id": "D07-C10",
+              "title": "Safe Retry & Unknown Outcomes"
+            },
+            {
+              "id": "D07-C11",
+              "title": "Data Reconciliation & Failure Recovery"
+            }
+          ]
+        },
+        {
+          "id": "D08",
+          "title": "Reliability, Fault Tolerance & Traffic Protection",
+          "description": "",
+          "source": "T_TOPICS.md",
+          "concepts": [
+            {
+              "id": "D08-C01",
+              "title": "Single Point of Failure (SPOF)"
+            },
+            {
+              "id": "D08-C02",
+              "title": "Redundancy & High Availability"
+            },
+            {
+              "id": "D08-C03",
+              "title": "Active-Active vs. Active-Passive"
+            },
+            {
+              "id": "D08-C04",
+              "title": "Health Checks & Failover"
+            },
+            {
+              "id": "D08-C05",
+              "title": "Timeout, Deadline & Retry Strategies"
+            },
+            {
+              "id": "D08-C06",
+              "title": "Exponential Backoff & Jitter"
+            },
+            {
+              "id": "D08-C07",
+              "title": "Circuit Breaker Pattern"
+            },
+            {
+              "id": "D08-C08",
+              "title": "Bulkhead Pattern"
+            },
+            {
+              "id": "D08-C09",
+              "title": "Graceful Degradation & Fallback"
+            },
+            {
+              "id": "D08-C10",
+              "title": "Rate Limiting & Quota Management"
+            },
+            {
+              "id": "D08-C11",
+              "title": "Backpressure & Load Shedding"
+            },
+            {
+              "id": "D08-C12",
+              "title": "Queue Management & Resource Exhaustion"
+            },
+            {
+              "id": "D08-C13",
+              "title": "Disaster Recovery: RTO & RPO"
+            }
+          ]
+        },
+        {
+          "id": "D09",
+          "title": "Security, Observability & Production Monitoring",
+          "description": "",
+          "source": "T_TOPICS.md",
+          "concepts": [
+            {
+              "id": "D09-C01",
+              "title": "Authentication & Authorization"
+            },
+            {
+              "id": "D09-C02",
+              "title": "OAuth 2.0, OIDC & JWT Fundamentals"
+            },
+            {
+              "id": "D09-C03",
+              "title": "RBAC, ABAC & Resource-level Authorization"
+            },
+            {
+              "id": "D09-C04",
+              "title": "Encryption in Transit & Encryption at Rest"
+            },
+            {
+              "id": "D09-C05",
+              "title": "Secrets Management & Key Rotation"
+            },
+            {
+              "id": "D09-C06",
+              "title": "Threat Modeling & Security Fundamentals"
+            },
+            {
+              "id": "D09-C07",
+              "title": "Centralized Logging"
+            },
+            {
+              "id": "D09-C08",
+              "title": "Metrics & Distributed Tracing"
+            },
+            {
+              "id": "D09-C09",
+              "title": "Correlation ID & Trace Context Propagation"
+            },
+            {
+              "id": "D09-C10",
+              "title": "Latency, Throughput, Error Rate & Saturation"
+            },
+            {
+              "id": "D09-C11",
+              "title": "Health Checks & Alerting"
+            },
+            {
+              "id": "D09-C12",
+              "title": "SLI, SLO, SLA & Error Budget"
+            }
+          ]
+        },
+        {
+          "id": "D10",
+          "title": "System Design Case Studies",
+          "description": "",
+          "source": "T_TOPICS.md",
+          "concepts": [
+            {
+              "id": "D10-C01",
+              "title": "URL Shortener"
+            },
+            {
+              "id": "D10-C02",
+              "title": "Notification Service"
+            },
+            {
+              "id": "D10-C03",
+              "title": "E-commerce Order Processing"
+            },
+            {
+              "id": "D10-C04",
+              "title": "Payment Processing System"
+            },
+            {
+              "id": "D10-C05",
+              "title": "Distributed Job Processing System"
+            },
+            {
+              "id": "D10-C06",
+              "title": "SaaS Platform Architecture Evolution"
+            },
+            {
+              "id": "D10-C07",
+              "title": "Design Justification & Trade-off Analysis"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "MICROSERVICES",
+      "name": "Microservices",
+      "icon": "boxes",
+      "topics": [
+        {
+          "id": "M01",
+          "title": "Microservices Fundamentals & Service Decomposition",
+          "description": "",
+          "source": "T_TOPICS.md",
+          "concepts": [
+            {
+              "id": "M01-C01",
+              "title": "Monolith vs. Modular Monolith vs. Microservices"
+            },
+            {
+              "id": "M01-C02",
+              "title": "Microservices Benefits, Challenges & Trade-offs"
+            },
+            {
+              "id": "M01-C03",
+              "title": "Service Decomposition & Business Capabilities"
+            },
+            {
+              "id": "M01-C04",
+              "title": "Service Boundaries & Data Ownership"
+            },
+            {
+              "id": "M01-C05",
+              "title": "Domain-Driven Design (DDD) Fundamentals"
+            },
+            {
+              "id": "M01-C06",
+              "title": "Bounded Contexts & Domain Models"
+            },
+            {
+              "id": "M01-C07",
+              "title": "High Cohesion & Loose Coupling"
+            },
+            {
+              "id": "M01-C08",
+              "title": "Distributed Monolith & Microservices Anti-patterns"
+            },
+            {
+              "id": "M01-C09",
+              "title": "Microservices Adoption & Migration Strategies"
+            }
+          ]
+        },
+        {
+          "id": "M02",
+          "title": "Inter-Service Communication & API Design",
+          "description": "",
+          "source": "T_TOPICS.md",
+          "concepts": [
+            {
+              "id": "M02-C01",
+              "title": "Synchronous vs. Asynchronous Communication"
+            },
+            {
+              "id": "M02-C02",
+              "title": "REST APIs & HTTP/HTTPS"
+            },
+            {
+              "id": "M02-C03",
+              "title": "Service-to-Service Communication"
+            },
+            {
+              "id": "M02-C04",
+              "title": "API Contracts & Backward Compatibility"
+            },
+            {
+              "id": "M02-C05",
+              "title": "API Versioning & Evolution"
+            },
+            {
+              "id": "M02-C06",
+              "title": "API Gateway & Request Routing"
+            },
+            {
+              "id": "M02-C07",
+              "title": "Service Discovery & Service Registry"
+            },
+            {
+              "id": "M02-C08",
+              "title": "Communication Timeouts & Error Handling"
+            },
+            {
+              "id": "M02-C09",
+              "title": "REST vs. gRPC Fundamentals"
+            },
+            {
+              "id": "M02-C10",
+              "title": "Integration & Contract Testing"
+            }
+          ]
+        },
+        {
+          "id": "M03",
+          "title": "Data Ownership & Distributed Transactions",
+          "description": "",
+          "source": "T_TOPICS.md",
+          "concepts": [
+            {
+              "id": "M03-C01",
+              "title": "Database per Service & Data Ownership"
+            },
+            {
+              "id": "M03-C02",
+              "title": "Data Sharing Across Services"
+            },
+            {
+              "id": "M03-C03",
+              "title": "Cross-Service Data Consistency"
+            },
+            {
+              "id": "M03-C04",
+              "title": "Local Transactions vs. Distributed Transactions"
+            },
+            {
+              "id": "M03-C05",
+              "title": "Two-Phase Commit (2PC) Limitations"
+            },
+            {
+              "id": "M03-C06",
+              "title": "Saga Pattern: Choreography vs. Orchestration"
+            },
+            {
+              "id": "M03-C07",
+              "title": "Compensating Transactions"
+            },
+            {
+              "id": "M03-C08",
+              "title": "Strong Consistency vs. Eventual Consistency"
+            },
+            {
+              "id": "M03-C09",
+              "title": "Transactional Outbox Pattern & Dual-Write Problem"
+            },
+            {
+              "id": "M03-C10",
+              "title": "Idempotency & Duplicate Request Handling"
+            }
+          ]
+        },
+        {
+          "id": "M04",
+          "title": "Messaging & Event-Driven Architecture",
+          "description": "",
+          "source": "T_TOPICS.md",
+          "concepts": [
+            {
+              "id": "M04-C01",
+              "title": "Event-Driven Architecture (EDA)"
+            },
+            {
+              "id": "M04-C02",
+              "title": "Events, Commands & Message Contracts"
+            },
+            {
+              "id": "M04-C03",
+              "title": "Message Brokers & Asynchronous Processing"
+            },
+            {
+              "id": "M04-C04",
+              "title": "Message Queue vs. Publish-Subscribe"
+            },
+            {
+              "id": "M04-C05",
+              "title": "Delivery Semantics: At-most-once, At-least-once & Exactly-once"
+            },
+            {
+              "id": "M04-C06",
+              "title": "Duplicate Messages & Idempotent Consumers"
+            },
+            {
+              "id": "M04-C07",
+              "title": "Message Ordering & Partitioning"
+            },
+            {
+              "id": "M04-C08",
+              "title": "Retry Policies & Dead-Letter Queues"
+            },
+            {
+              "id": "M04-C09",
+              "title": "Apache Kafka Fundamentals"
+            },
+            {
+              "id": "M04-C10",
+              "title": "Consumer Groups & Message Processing"
+            },
+            {
+              "id": "M04-C11",
+              "title": "Schema Evolution & Compatibility"
+            }
+          ]
+        },
+        {
+          "id": "M05",
+          "title": "Resilience & Distributed Security",
+          "description": "",
+          "source": "T_TOPICS.md",
+          "concepts": [
+            {
+              "id": "M05-C01",
+              "title": "Distributed System Failures & Cascading Failures"
+            },
+            {
+              "id": "M05-C02",
+              "title": "Timeouts, Deadlines & Retry Policies"
+            },
+            {
+              "id": "M05-C03",
+              "title": "Exponential Backoff & Jitter"
+            },
+            {
+              "id": "M05-C04",
+              "title": "Circuit Breaker Pattern"
+            },
+            {
+              "id": "M05-C05",
+              "title": "Bulkhead Pattern"
+            },
+            {
+              "id": "M05-C06",
+              "title": "Rate Limiting & Graceful Degradation"
+            },
+            {
+              "id": "M05-C07",
+              "title": "Authentication & Authorization Across Services"
+            },
+            {
+              "id": "M05-C08",
+              "title": "OAuth 2.0, OpenID Connect & JWT Fundamentals"
+            },
+            {
+              "id": "M05-C09",
+              "title": "Service-to-Service Authentication"
+            },
+            {
+              "id": "M05-C10",
+              "title": "Mutual TLS (mTLS)"
+            },
+            {
+              "id": "M05-C11",
+              "title": "Secrets & Credential Management"
+            }
+          ]
+        },
+        {
+          "id": "M06",
+          "title": "Observability & Production Operations",
+          "description": "",
+          "source": "T_TOPICS.md",
+          "concepts": [
+            {
+              "id": "M06-C01",
+              "title": "Observability: Logging, Metrics & Distributed Tracing"
+            },
+            {
+              "id": "M06-C02",
+              "title": "Centralized Logging & Structured Logging"
+            },
+            {
+              "id": "M06-C03",
+              "title": "Correlation ID & Trace Context Propagation"
+            },
+            {
+              "id": "M06-C04",
+              "title": "Latency, Throughput, Error Rate & Saturation"
+            },
+            {
+              "id": "M06-C05",
+              "title": "Distributed Tracing: Trace & Span"
+            },
+            {
+              "id": "M06-C06",
+              "title": "Root-Cause Analysis Across Services"
+            },
+            {
+              "id": "M06-C07",
+              "title": "Health Checks: Liveness & Readiness"
+            },
+            {
+              "id": "M06-C08",
+              "title": "Monitoring, Alerting & SLI/SLO Fundamentals"
+            },
+            {
+              "id": "M06-C09",
+              "title": "Docker & Containerization Fundamentals"
+            },
+            {
+              "id": "M06-C10",
+              "title": "Kubernetes: Pod, Deployment & Service"
+            },
+            {
+              "id": "M06-C11",
+              "title": "Configuration & Secrets Management"
+            },
+            {
+              "id": "M06-C12",
+              "title": "Resource Requests, Limits & Horizontal Scaling"
+            },
+            {
+              "id": "M06-C13",
+              "title": "Deployment, Availability & Production Troubleshooting"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "GIT",
+      "name": "Git",
+      "icon": "git-branch",
+      "topics": [
+        {
+          "id": "G01",
+          "title": "Git Fundamentals & Daily Workflow",
+          "description": "",
+          "source": "T_TOPICS.md",
+          "concepts": [
+            {
+              "id": "G01-C01",
+              "title": "Git vs. Centralized Version Control Systems"
+            },
+            {
+              "id": "G01-C02",
+              "title": "Working Directory, Staging Area & Repository"
+            },
+            {
+              "id": "G01-C03",
+              "title": "Tracked, Untracked & Modified Files"
+            },
+            {
+              "id": "G01-C04",
+              "title": "Commits, HEAD & Branch Fundamentals"
+            },
+            {
+              "id": "G01-C05",
+              "title": "Snapshot-based Version Control"
+            },
+            {
+              "id": "G01-C06",
+              "title": "git status, git add & git commit"
+            },
+            {
+              "id": "G01-C07",
+              "title": "git diff: Working Directory vs. Staging Area vs. Repository"
+            },
+            {
+              "id": "G01-C08",
+              "title": ".gitignore & Tracked vs. Untracked Files"
+            },
+            {
+              "id": "G01-C09",
+              "title": "Atomic Commits & Commit Message Best Practices"
+            }
+          ]
+        },
+        {
+          "id": "G02",
+          "title": "Branching, Merge & Rebase",
+          "description": "",
+          "source": "T_TOPICS.md",
+          "concepts": [
+            {
+              "id": "G02-C01",
+              "title": "Branch Creation, Switching & Deletion"
+            },
+            {
+              "id": "G02-C02",
+              "title": "Fast-Forward vs. Three-Way Merge"
+            },
+            {
+              "id": "G02-C03",
+              "title": "Merge vs. Rebase"
+            },
+            {
+              "id": "G02-C04",
+              "title": "Interactive Rebase & Commit Squashing"
+            },
+            {
+              "id": "G02-C05",
+              "title": "Cherry-Pick"
+            },
+            {
+              "id": "G02-C06",
+              "title": "Merge/Rebase Conflicts & Resolution"
+            },
+            {
+              "id": "G02-C07",
+              "title": "Safe Branch Integration & Commit History Management"
+            }
+          ]
+        },
+        {
+          "id": "G03",
+          "title": "Undo, Reset & Recovery",
+          "description": "",
+          "source": "T_TOPICS.md",
+          "concepts": [
+            {
+              "id": "G03-C01",
+              "title": "git reset: --soft, --mixed & --hard"
+            },
+            {
+              "id": "G03-C02",
+              "title": "git revert vs. git reset"
+            },
+            {
+              "id": "G03-C03",
+              "title": "git restore & Unstaging Changes"
+            },
+            {
+              "id": "G03-C04",
+              "title": "git commit --amend"
+            },
+            {
+              "id": "G03-C05",
+              "title": "git reflog & Lost Commit Recovery"
+            },
+            {
+              "id": "G03-C06",
+              "title": "Detached HEAD & Commit Recovery"
+            },
+            {
+              "id": "G03-C07",
+              "title": "Safe Recovery from Accidental Operations"
+            },
+            {
+              "id": "G03-C08",
+              "title": "Removing Sensitive Data from Git History"
+            }
+          ]
+        },
+        {
+          "id": "G04",
+          "title": "Remote Repositories & Collaboration",
+          "description": "",
+          "source": "T_TOPICS.md",
+          "concepts": [
+            {
+              "id": "G04-C01",
+              "title": "Remote Repositories & Remote Configuration"
+            },
+            {
+              "id": "G04-C02",
+              "title": "Local Branches vs. Remote-Tracking Branches"
+            },
+            {
+              "id": "G04-C03",
+              "title": "git fetch vs. git pull"
+            },
+            {
+              "id": "G04-C04",
+              "title": "git push & Upstream Tracking"
+            },
+            {
+              "id": "G04-C05",
+              "title": "Non-Fast-Forward Push Rejections"
+            },
+            {
+              "id": "G04-C06",
+              "title": "Force Push vs. --force-with-lease"
+            },
+            {
+              "id": "G04-C07",
+              "title": "Synchronizing Feature Branches with Main"
+            },
+            {
+              "id": "G04-C08",
+              "title": "Feature Branch Workflow & Pull Requests"
+            },
+            {
+              "id": "G04-C09",
+              "title": "Merge vs. Rebase in Team Collaboration"
+            }
+          ]
+        },
+        {
+          "id": "G05",
+          "title": "Git History & Troubleshooting",
+          "description": "",
+          "source": "T_TOPICS.md",
+          "concepts": [
+            {
+              "id": "G05-C01",
+              "title": "git log & Commit History Inspection"
+            },
+            {
+              "id": "G05-C02",
+              "title": "git show & Commit Changes"
+            },
+            {
+              "id": "G05-C03",
+              "title": "Commit Graphs & History Analysis"
+            },
+            {
+              "id": "G05-C04",
+              "title": "Comparing Branches, Commits & Tags"
+            },
+            {
+              "id": "G05-C05",
+              "title": "git blame & Change Investigation"
+            },
+            {
+              "id": "G05-C06",
+              "title": "git bisect & Regression Debugging"
+            },
+            {
+              "id": "G05-C07",
+              "title": "Diagnosing Unexpected Changes & Commit History"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1 @@
+export function escapeHtml(v=""){return String(v).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]))}export function icon(n){return({coffee:"☕",database:"▤",layers:"▱",workflow:"⌘",boxes:"▦","git-branch":"⑂",search:"⌕",home:"⌂",network:"⌘",moon:"☾",sun:"☼"})[n]??"•"}

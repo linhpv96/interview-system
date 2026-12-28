@@ -1,0 +1,1 @@
+export function emit(name,detail={}){window.dispatchEvent(new CustomEvent(`hub:${name}`,{detail}));}export function on(name,handler){window.addEventListener(`hub:${name}`,handler);return()=>window.removeEventListener(`hub:${name}`,handler);}
