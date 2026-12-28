@@ -1,4 +1,4 @@
-# Technical Knowledge Hub
+# Technical Knowledge
 
 Static, framework-free knowledge hub built with HTML, CSS and Vanilla JavaScript ES Modules. Ready for GitHub Pages.
 
